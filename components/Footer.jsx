@@ -119,13 +119,14 @@ const Footer = () => {
                 <div className="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center flex-shrink-0 text-[#83A625]">
                   <FaMapMarkerAlt size={20} />
                 </div>
-                <p className="text-white/60 text-sm leading-relaxed">
-                  Ramzan Plaza College Road Bhakkar 
-                </p>
-               
-                   <p className="text-white/60 text-sm leading-relaxed">
-                  458 A Al Rehman Garden Phase 2, Lahore, Pakistan
-                </p>
+                <div className="space-y-2">
+                  <p className="text-white/60 text-sm leading-relaxed">
+                    Ramzan Plaza College Road Bhakkar 
+                  </p>
+                  <p className="text-white/60 text-sm leading-relaxed">
+                    458 A Al Rehman Garden Phase 2, Lahore, Pakistan
+                  </p>
+                </div>
               </div>
               <div className="flex gap-4">
                 <div className="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center flex-shrink-0 text-[#83A625]">
