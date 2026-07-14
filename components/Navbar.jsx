@@ -133,7 +133,7 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col">
                 <span className="text-[10px] font-bold text-gray-400 uppercase leading-none">Call Experts</span>
-                <span className="text-[#000066] font-black text-sm tracking-tight">+92 300 1234567</span>
+                <span className="text-[#000066] font-black text-sm tracking-tight">+92 3700469210</span>
               </div>
             </a>
 
